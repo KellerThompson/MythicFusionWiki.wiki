@@ -49,3 +49,19 @@ mySkill:
 ```
 
 # Mechanics
+
+## DiscordWeebHook
+* Send a message to a discord using weebhooks, the message to send need to be stored as a `json` file in `server/plugins/MythicFusion/discord/`. You can use a page as [discohook.org](https://discohook.org/) to fully edit a message and get the json data.
+
+| Attributes    | Alias  | Description   | Default |
+|--------------|--------------|--------------|--------------|
+| webhook | url | The weebhook url | https://discord.com/api/webhooks/xxxx |
+| json | file | The name of the file, do not include the extension .json| example |
+
+* Example
+```
+#Make sure to use your weebhook url
+mySkill:
+  Skills:
+    - DiscordWeebHook{url=https://discord.com/api/webhooks/000yourUrl0000; file=myFile}
+```
