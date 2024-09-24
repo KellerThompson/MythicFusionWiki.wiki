@@ -1,3 +1,5 @@
+These mechanics and conditions require [LibDisguise](https://www.spigotmc.org/resources/libs-disguises-free.81/) plugin to be loaded.
+
 # ◼ Conditions
 
 ## ◻ disguised
