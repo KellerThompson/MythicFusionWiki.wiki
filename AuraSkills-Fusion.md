@@ -5,7 +5,7 @@
 
 | Attributes    | Alias  | Description   | Default |
 |--------------|--------------|--------------|--------------|
-| skill | s | The skill to check, [skills list](https://docs.aurelium.dev/auraskills-api-bukkit/dev/aurelium/auraskills/api/skill/Skills.html) | FARMING | 
+| skill | s | The skill to check. [Skill list](https://docs.aurelium.dev/auraskills-api-bukkit/dev/aurelium/auraskills/api/skill/Skills.html) | FARMING | 
 | level    | value, l| Required level for the skill| 1.0|
 
 * Example: Sends a message to the caster if has at least 100 levels on mining.
@@ -22,7 +22,7 @@ mySkill:
 
 | Attributes    | Alias  | Description   | Default |
 |--------------|--------------|--------------|--------------|
-| stat | s | The stat to check, [stats list](https://docs.aurelium.dev/auraskills-api-bukkit/dev/aurelium/auraskills/api/stat/Stats.html) | STRENGTH | 
+| stat | s | The stat to check. [Stat list](https://docs.aurelium.dev/auraskills-api-bukkit/dev/aurelium/auraskills/api/stat/Stats.html) | STRENGTH | 
 | level    | value, l| Required level for the stat| 1.0|
 
 * Example: Sends a message to the caster if has at least 100 levels on speed.
@@ -87,7 +87,7 @@ mySkill:
 | Attributes    | Alias  | Description   | Default |
 |--------------|--------------|--------------|--------------|
 | modifierName| name, n | Name to identify the modifier, cannot be null. |   |
-| stat | s | The stat for the modifier, [stats list](https://docs.aurelium.dev/auraskills-api-bukkit/dev/aurelium/auraskills/api/stat/Stats.html) | STRENGTH | 
+| stat | s | The stat for the modifier. [Stat list](https://docs.aurelium.dev/auraskills-api-bukkit/dev/aurelium/auraskills/api/stat/Stats.html) | STRENGTH | 
 | value | v | Value for the modifier | 0.0 |
 | log | l | Should it be logged in the console when the modifier is applied? | false |
 
@@ -110,6 +110,8 @@ mySkill:
 ```
 mySkill:
   Skills:
+    - AddStat{name=healthBuff; stat=HEALTH; value=50; log=true}
+    - delay 200
     - RemoveStat{name=healthBuff; log=true}
 ```
 
@@ -162,7 +164,7 @@ mySkill:
 
 | Attributes    | Alias  | Description   | Default |
 |--------------|--------------|--------------|--------------|
-| stat | s | The stat, [stats list](https://docs.aurelium.dev/auraskills-api-bukkit/dev/aurelium/auraskills/api/stat/Stats.html) | STRENGTH | 
+| stat | s | The stat. [Stat list](https://docs.aurelium.dev/auraskills-api-bukkit/dev/aurelium/auraskills/api/stat/Stats.html) | STRENGTH | 
 | maxAmount | limit | The maximum value of the amount of damage to be considered. It works to prevent a player from doing exaggerated damage if he has a very high stat. | 100.0
 | minAmount | min | The minimum value of the amount of damage to be considered. | 0.1 |
 | percentage | p | The stat percentage to be considered for the amount of damage. | 1.0 |
