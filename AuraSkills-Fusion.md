@@ -140,3 +140,36 @@ mySkill:
   Skills:
     - ConsumeMana{m=50}
 ```
+
+## AuraSkillXP
+* Gives the player experience for a specific skill.  
+
+| Attributes    | Alias  | Description   | Default |
+|--------------|--------------|--------------|--------------|
+| skill | s | The skill, [skills list](https://docs.aurelium.dev/auraskills-api-bukkit/dev/aurelium/auraskills/api/skill/Skills.html) | FARMING |
+| xp | value, v | Amount of experience to give. The total amount of experience is affected by the player's active multipliers. | 1.0 |
+| log | l | Should it be logged in the console? | false |
+
+* Example: Maybe give some xp after killing a mob `@Trigger ~onDeath` wink wink
+```
+mySkill:
+  Skills:
+    - AuraSkillXP{xp=10; log=true; skill=MINING}
+```
+
+## AuraDamage
+* Similar to [damage mechanic](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/skills/mechanics/damage), the difference is that the amount is determined by the level of a specific stat.
+
+| Attributes    | Alias  | Description   | Default |
+|--------------|--------------|--------------|--------------|
+| stat | s | The stat, [stats list](https://docs.aurelium.dev/auraskills-api-bukkit/dev/aurelium/auraskills/api/stat/Stats.html) | STRENGTH | 
+| maxAmount | limit | The maximum value of the amount of damage to be considered. It works to prevent a player from doing exaggerated damage if he has a very high stat. | 100.0
+| minAmount | min | The minimum value of the amount of damage to be considered. | 0.1 |
+| percentage | p | The stat percentage to be considered for the amount of damage. | 1.0 |
+
+* Example: Damages nearby entities by 50% of their stat health.
+```
+mySkill:
+  Skills:
+    - AuraDamage{stat=HEALTH; p=0.5} @EIR{r=5}
+```
