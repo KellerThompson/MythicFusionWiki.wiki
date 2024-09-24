@@ -80,3 +80,20 @@ mySkill:
 ```
 
 # Mechanics
+
+## AddStat
+* Adds a stat modifier to a player. If you use it on a non player entity the condition will returns false.
+
+| Attributes    | Alias  | Description   | Default |
+|--------------|--------------|--------------|--------------|
+| modifierName| name, n | Name to identify the modifier, cannot be null. |   |
+| stat | s | The stat to check, [stats list](https://docs.aurelium.dev/auraskills-api-bukkit/dev/aurelium/auraskills/api/stat/Stats.html) | STRENGTH | 
+| value | v | Value for the modifier | 0.0 |
+| log | l | Should it be logged in the console when the modifier is applied? | false |
+
+* Example
+```
+mySkill:
+  Skills:
+    - AddStat{name=healthBuff; stat=HEALTH; value=50; log=true}
+```
