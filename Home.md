@@ -2,7 +2,7 @@
 MythicFusion is a Spigot plugins that integrates new conditions and mechanics for other plugins to MythicMobs.
 
 ## Installation 
-1. Use `spigot/paper 1.21` and `java 17`
+1. Use `spigot/paper 1.20 - 1.21` and `java 17`
 2. Download the last version of MythicFusion
 3. Make sure you have the following plugins installed in your server:
 
