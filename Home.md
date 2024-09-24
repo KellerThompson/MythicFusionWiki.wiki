@@ -1,9 +1,9 @@
-## Description
+## ◻ Description
 MythicFusion is a Spigot plugin that integrates new conditions and mechanics for other plugins to MythicMobs. 
 * This is my first plugin so if you find an error/bug please create an issue [here](https://github.com/KellerThompson/MythicFusionWiki/issues). 
 * All comments and suggestions are wellcome
 
-## Installation 
+## ◻ Installation 
 1. Use `spigot/paper 1.20 - 1.21` and `java 21`
 2. Download the last version of MythicFusion [here](https://modrinth.com/plugin/mythicfusion).
 3. Make sure you have the following plugins installed in your server:
@@ -22,6 +22,6 @@ MythicFusion is a Spigot plugin that integrates new conditions and mechanics for
 5. Enjoy the new mechanics and conditions.
 6. If you find an error/bug report the issue [here](https://github.com/KellerThompson/MythicFusionWiki/issues)
 
-## License
+## ◻ License
 * All rights reserved.
 
