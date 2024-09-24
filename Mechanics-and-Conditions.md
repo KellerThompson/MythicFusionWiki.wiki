@@ -2,6 +2,8 @@
 
 ### Conditions
 
+#### hasExpired
+
 ### Mechanics
 
 ## AuraSkills
