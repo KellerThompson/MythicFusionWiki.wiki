@@ -106,7 +106,7 @@ mySkill:
 | Attributes    | Alias  | Description   | Default |
 |--------------|--------------|--------------|--------------|
 | modifierName| name, n | Name to identify the modifier, cannot be null. |   |
-| log | l | Should it be logged in the console when the modifier is applied? | false |
+| log | l | Should it be logged in the console when the modifier is removed? | false |
 
 * Example
 ```
