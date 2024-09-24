@@ -62,4 +62,21 @@ mySkill:
     - message{m="You can use this awesome skill x2"}
 ```
 
+## AuraLuck
+* Similar to [chance mechanic]() but it's based on the luck stat, you can use a factor to determine how much the probability of winning increases for each level of luck. If you use it on a non player entity the condition will returns false.
+
+| Attributes    | Alias  | Description   | Default |
+|--------------|--------------|--------------|--------------|
+| factor | f | With a factor of 100 each level of luck increases the probability by 1%. Change it according to your needs. | 100.0 |
+| minLuck | ml | You can also set a minimum winning percentage, useful in case the player's luck level (divided by the factor) does not reach a minimum value. Remember that the value must be a number between `0.0 and 1.0`. | 0.0 |
+
+* Example: With a factor of 50, each level of luck increases the probability of winning by 2%. The player needs to have at least 25 levels of luck to have a 50% chance of winning.
+```
+mySkill:
+  Conditions:
+    - AuraLuck{factor=50; minLuck=0.01} true
+  Skills:
+    - message{m="good luck!"}
+```
+
 # Mechanics
