@@ -1,4 +1,4 @@
-## Project Description
+## Description
 MythicFusion is a Spigot plugins that integrates new conditions and mechanics for other plugins to MythicMobs
 
 ## Installation 
