@@ -1,6 +1,6 @@
-# Conditions
+# ◼ Conditions
 
-## disguised
+## ◻ disguised
 * Cheks if a target is disguised.
 * Example
 ```
