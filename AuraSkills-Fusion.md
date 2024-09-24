@@ -150,7 +150,7 @@ mySkill:
 
 | Attributes    | Alias  | Description   | Default |
 |--------------|--------------|--------------|--------------|
-| skill | s | The skill, [skills list](https://docs.aurelium.dev/auraskills-api-bukkit/dev/aurelium/auraskills/api/skill/Skills.html) | FARMING |
+| skill | s | The skill. [Skill list](https://docs.aurelium.dev/auraskills-api-bukkit/dev/aurelium/auraskills/api/skill/Skills.html) | FARMING |
 | xp | value, v | Amount of experience to give. The total amount of experience is affected by the player's active multipliers. | 1.0 |
 | log | l | Should it be logged in the console? | false |
 
