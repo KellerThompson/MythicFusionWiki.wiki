@@ -1,6 +1,6 @@
-# Conditions
+# ◼ Conditions
 
-## AuraSkill
+## ◻ AuraSkill
 * Checks if the target player has the required skill level or higher. If you use it on a non player entity the condition will returns false.
 
 | Attributes    | Alias  | Description   | Default |
@@ -17,7 +17,7 @@ mySkill:
     - message{m="touch grass"}
 ```
 
-## AuraStat
+## ◻ AuraStat
 * Checks if the target player has the required stat level or higher. If you use it on a non player entity the condition will returns false.
 
 | Attributes    | Alias  | Description   | Default |
@@ -34,7 +34,7 @@ mySkill:
     - message{m="Gets the Zoomies!"}
 ```
 
-## AuraMana
+## ◻ AuraMana
 * Checks if the target player has the required maná. If you use it on a non player entity the condition will returns false.
 
 | Attributes    | Alias  | Description   | Default |
@@ -50,7 +50,7 @@ mySkill:
     - message{m="You can use this awesome skill"}
 ```
 
-## AuraMaxMana
+## ◻ AuraMaxMana
 * Checks if the target player has maximum maná. If you use it on a non player entity the condition will returns false.
 
 * Example: Sends a message to the caster if he has maximum maná.
@@ -62,7 +62,7 @@ mySkill:
     - message{m="You can use this awesome skill x2"}
 ```
 
-## AuraLuck
+## ◻ AuraLuck
 * Similar to [chance mechanic]() but it's based on the luck stat, you can use a factor to determine how much the probability of winning increases for each level of luck. If you use it on a non player entity the condition will returns false.
 
 | Attributes    | Alias  | Description   | Default |
@@ -79,9 +79,9 @@ mySkill:
     - message{m="good luck!"}
 ```
 
-# Mechanics
+# ◼ Mechanics
 
-## AddStat
+## ◻ AddStat
 * Adds a stat modifier to a player.
 
 | Attributes    | Alias  | Description   | Default |
@@ -98,7 +98,7 @@ mySkill:
     - AddStat{name=healthBuff; stat=HEALTH; value=50; log=true}
 ```
 
-## RemoveStat
+## ◻ RemoveStat
 * Removes a stat modifier from a player. 
 
 | Attributes    | Alias  | Description   | Default |
@@ -115,7 +115,7 @@ mySkill:
     - RemoveStat{name=healthBuff; log=true}
 ```
 
-## GiveMana
+## ◻ GiveMana
 * Gives some maná to the player. 
 
 | Attributes    | Alias  | Description   | Default |
@@ -129,7 +129,7 @@ mySkill:
     - GiveMana{m=50}
 ```
 
-## ConsumeMana
+## ◻ ConsumeMana
 * Consumes some maná from the player. 
 
 | Attributes    | Alias  | Description   | Default |
@@ -143,7 +143,7 @@ mySkill:
     - ConsumeMana{m=50}
 ```
 
-## AuraSkillXP
+## ◻ AuraSkillXP
 * Gives the player experience for a specific skill.  
 
 | Attributes    | Alias  | Description   | Default |
@@ -159,7 +159,7 @@ mySkill:
     - AuraSkillXP{xp=10; log=true; skill=MINING}
 ```
 
-## AuraDamage
+## ◻ AuraDamage
 * Similar to [damage mechanic](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/skills/mechanics/damage), the difference is that the amount is determined by the level of a specific stat.
 
 | Attributes    | Alias  | Description   | Default |
