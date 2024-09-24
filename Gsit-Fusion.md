@@ -1,3 +1,5 @@
+These mechanics and conditions require [Gsit](https://www.spigotmc.org/resources/gsit-modern-sit-seat-and-chair-lay-and-crawl-plugin-1-16-1-21-1.62325/) plugin to be loaded.
+
 # ◼ Conditions
 
 ## ◻ isSitting
