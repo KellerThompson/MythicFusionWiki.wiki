@@ -1,3 +1,5 @@
+These mechanics and conditions require [Essentialsx](https://essentialsx.net/downloads.html) plugin to be loaded.
+
 # ◼ Conditions
 
 ## ◻ isAfk
