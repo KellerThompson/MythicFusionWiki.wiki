@@ -1,5 +1,5 @@
 ## Description
-MythicFusion is a Spigot plugins that integrates new conditions and mechanics for other plugins to MythicMobs
+MythicFusion is a Spigot plugins that integrates new conditions and mechanics for other plugins to MythicMobs.
 
 ## Installation 
 1. Use `spigot/paper 1.21`
