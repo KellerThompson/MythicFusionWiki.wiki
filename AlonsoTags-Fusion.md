@@ -1,4 +1,4 @@
-These are mechanics and conditions that require AlonsoTags plugin to be loaded.
+These are mechanics and conditions that require [AlonsoTags](https://www.spigotmc.org/resources/%E2%9C%85-alonsotags-1-8-%E2%80%A2-unlimited-tags-textures-custom-model-data.83664/) plugin to be loaded.
 
 # ◼ Conditions
 
