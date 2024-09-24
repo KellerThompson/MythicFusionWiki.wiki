@@ -122,7 +122,7 @@ mySkill:
 ```
 
 ## ◻ EssJail
-* Sends to jail a player. Similar to use the command `/jail <player> <jailId> <time>`.
+* Sends a player to jail. Similar to use the command `/jail <player> <jailId> <time>`.
 
 | Attributes    | Alias  | Description   | Default |
 |--------------|--------------|--------------|--------------|
@@ -136,5 +136,3 @@ mySkill:
   Skills:
     - EssJail{set=true; time=5h; jailId=thePit}
 ```
-
-# ◼ Mechanics
