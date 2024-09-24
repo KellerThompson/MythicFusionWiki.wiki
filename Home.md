@@ -23,5 +23,5 @@ All comments and suggestions are wellcome
 6. If you find an error/bug report the issue [here](https://github.com/KellerThompson/MythicFusionWiki/issues)
 
 ## License
-* All rights reserved unless explicitly stated.
+* All rights reserved.
 
