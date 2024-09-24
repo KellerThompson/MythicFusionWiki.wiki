@@ -27,7 +27,7 @@ mySkill:
 |--------------|--------------|--------------|--------------|
 | hours | h, time, t | Playing hours | 1.0 |
 
-* Example 1: Send a message to the caster/player if has the atleast 100 playing hours
+* Example 1: Send a message to the caster if has at least 100 hours of game time.
 ```
 mySkill:
   Conditions:
