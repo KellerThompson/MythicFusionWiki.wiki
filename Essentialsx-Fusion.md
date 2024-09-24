@@ -61,8 +61,6 @@ mySkill:
 
 # ◼ Mechanics
 
-# ◼ Conditions
-
 ## ◻ EssAfk
 * Change the player's afk status. Similar to use the command `/afk`.
 
