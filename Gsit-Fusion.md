@@ -1,6 +1,6 @@
-# Conditions
+# ◼ Conditions
 
-## isSitting
+## ◻ isSitting
 * Cheks if a player is sitting. If you use it on a non player entity the condition will returns false.
 
 * Example
