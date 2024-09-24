@@ -1,7 +1,7 @@
 # Conditions
 
 ## disguised
-* Cheks if a player is disguised.
+* Cheks if a target is disguised.
 * Example
 ```
 mySkill:
