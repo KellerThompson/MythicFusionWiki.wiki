@@ -1,8 +1,8 @@
 These are mechanics and conditions that only need MythicMobs plugin to be loaded.
 
-# Conditions
+# ◼ Conditions
 
-## hasExpired
+## ◻ hasExpired
 * A condition that checks if the given date has expired. Useful for limited time skills or events.
 
 | Attributes    | Alias  | Description   | Default |
@@ -20,7 +20,7 @@ mySkill:
     - message{m="too late :c"}
 ```
 
-## timePlayed
+## ◻ timePlayed
 * A simple condition that checks for the hours a player has played. If you use it on a non player entity the condition will returns false.
 
 | Attributes    | Alias  | Description   | Default |
@@ -36,7 +36,7 @@ mySkill:
     - message{m="touch grass"}
 ```
 
-## sameWorld
+## ◻ sameWorld
 * A simple condition that checks if the caster and the target are in the same world. At the time I made this condition, the [distance](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/Skills/conditions/distance) condition returned an error if the caster and the target were in different worlds, it had no other purpose.
 
 * Example
@@ -48,9 +48,9 @@ mySkill:
     - message{m="yeah, same world idk"}
 ```
 
-# Mechanics
+# ◼ Mechanics
 
-## DiscordWeebHook
+## ◻ DiscordWeebHook
 * Send a message to a discord using weebhooks, the message to send need to be stored as a `json` file in `server/plugins/MythicFusion/discord/`. You can use a page as [discohook.org](https://discohook.org/) to fully edit a message and get the json data.
 
 | Attributes    | Alias  | Description   | Default |
