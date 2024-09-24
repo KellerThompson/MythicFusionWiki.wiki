@@ -1,3 +1,5 @@
+These are mechanics and conditions that require AlonsoTags plugin to be loaded.
+
 # ◼ Conditions
 
 ## ◻ useATag
