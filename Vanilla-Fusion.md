@@ -1,4 +1,4 @@
-These are mechanics and conditions that only need MythicMobs plugin to be loaded.
+These mechanics and conditions only need MythicMobs plugin to be loaded.
 
 # ◼ Conditions
 
