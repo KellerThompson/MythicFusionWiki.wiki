@@ -19,3 +19,5 @@ MythicFusion is a Spigot plugin that integrates new conditions and mechanics for
 4. Restart the server.
 5. Enjoy the new mechanics and conditios.
 6. If you find an error/bug report the issue [here](https://github.com/KellerThompson/MythicFusionWiki/issues)
+
+##License
