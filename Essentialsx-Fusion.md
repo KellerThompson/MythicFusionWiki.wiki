@@ -134,3 +134,22 @@ mySkill:
   Skills:
     - EssJail{set=true; time=5h; jailId=thePit}
 ```
+
+## ◻ SetLastLocation
+* When a player teleports, essentialsx saves his last position in order to be able to use the `/back` command. This mechanic is used to change that location.
+
+| Attributes    | Alias  | Description   | Default |
+|--------------|--------------|--------------|--------------|
+| world |  | name of the world | world |
+| x |  | Value for `x` coord | 0.0 |
+| y |  | Value for `y` coord | 100.0 |
+| z |  | Value for `z` coord | 0.0 |
+| yaw |  | Yaw value  | 0 |
+| pitch |  | Pitch value | 0 |
+
+* Example
+```
+mySkill:
+  Skills:
+    - SetLastLocation{world=hub; y=80;}
+```
