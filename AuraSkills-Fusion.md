@@ -1,4 +1,4 @@
-These are mechanics and conditions that require AuraSkills plugin to be loaded. 
+These mechanics and conditions require [AuraSkills](https://www.spigotmc.org/resources/auraskills.81069/) plugin to be loaded. 
 
 # ◼ Conditions
 
