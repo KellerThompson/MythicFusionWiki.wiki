@@ -20,4 +20,21 @@ mySkill:
     - message{m="too late :c"}
 ```
 
+## timePlayed
+* A simple condition that checks for the hours a player has played. If you use it on a non player entity the condition will returns false.
+
+| Attributes    | Alias  | Description   | Default |
+|--------------|--------------|--------------|--------------|
+| hours | h, time, t | Playing hours | 1.0 |
+
+* Example 1: Send a message to the caster/player if has the atleast 100 playing hours
+```
+mySkill:
+  Conditions:
+    - timePlayed{h=100}
+  Skills:
+    - message{m="touch grass"}
+```
+
+
 # Mechanics
