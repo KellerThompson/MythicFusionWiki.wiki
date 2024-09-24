@@ -1,3 +1,5 @@
+These are mechanics and conditions that require AuraSkills plugin to be loaded. 
+
 # ◼ Conditions
 
 ## ◻ AuraSkill
