@@ -60,3 +60,81 @@ mySkill:
 ```
 
 # ◼ Mechanics
+
+# ◼ Conditions
+
+## ◻ EssAfk
+* Change the player's afk status. Similar to use the command `/afk`.
+
+| Attributes    | Alias  | Description   | Default |
+|--------------|--------------|--------------|--------------|
+| set |  | The new value, can be true or false | true |
+
+* Example
+```
+mySkill:
+  Skills:
+    - EssAfk{set=true}
+```
+
+## ◻ EssFly
+* Change the player's flying status. Similar to use the command `/fly`.
+
+| Attributes    | Alias  | Description   | Default |
+|--------------|--------------|--------------|--------------|
+| set |  | The new value, can be true or false | true |
+
+* Example
+```
+mySkill:
+  Skills:
+    - EssFly{set=true}
+```
+
+## ◻ EssVanish
+* Change the player's vanish status. Similar to use the command `/vanish`.
+
+| Attributes    | Alias  | Description   | Default |
+|--------------|--------------|--------------|--------------|
+| set |  | The new value, can be true or false | true |
+| checkPerms | | Before change the vanish status checks if the player has permission "essentials.vanish". | true |
+
+* Example
+```
+mySkill:
+  Skills:
+    - EssVanish{set=true}
+```
+
+## ◻ EssMute
+* Mutes a player. Similar to use the command `/mute <player> <time>`.
+
+| Attributes    | Alias  | Description   | Default |
+|--------------|--------------|--------------|--------------|
+| set |  | The new value, can be true or false | true |
+| time|  | Time to mute the player | 1h |
+
+* Example
+```
+mySkill:
+  Skills:
+    - EssMute{set=true; time=5h}
+```
+
+## ◻ EssJail
+* Sends to jail a player. Similar to use the command `/jail <player> <jailId> <time>`.
+
+| Attributes    | Alias  | Description   | Default |
+|--------------|--------------|--------------|--------------|
+| set |  | The new value, can be true or false | true |
+| time |  | Time in jail | 1h |
+| jailId |  | The identifier for the jail | jail1 |
+
+* Example
+```
+mySkill:
+  Skills:
+    - EssJail{set=true; time=5h; jailId=thePit}
+```
+
+# ◼ Mechanics
