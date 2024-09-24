@@ -19,7 +19,7 @@ All comments and suggestions are wellcome
 | [LibDisguise](https://www.spigotmc.org/resources/libs-disguises-free.81/)| 10.0.44 | No   |
 
 4. Restart the server.
-5. Enjoy the new mechanics and conditios.
+5. Enjoy the new mechanics and conditions.
 6. If you find an error/bug report the issue [here](https://github.com/KellerThompson/MythicFusionWiki/issues)
 
 ## License
