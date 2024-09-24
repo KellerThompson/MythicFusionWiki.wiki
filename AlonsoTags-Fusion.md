@@ -1,6 +1,6 @@
-# Conditions
+# ◼ Conditions
 
-## useATag
+## ◻ useATag
 * Checks if the player has the given tag. If you use it on a non player entity the condition will returns false.
 
 | Attributes    | Alias  | Description   | Default |
