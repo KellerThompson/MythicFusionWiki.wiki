@@ -1,0 +1,18 @@
+## Project Description
+MythicFusion is a Spigot plugins that integrates new conditions and mechanics for other plugins to MythicMobs
+
+## Installation 
+1. Use `spigot/paper 1.21`
+2. Download the last version of MythicFusion
+3. Make sure you have the following plugins installed in your server:
+
+| Plugin       | Version      | Mandatory ?   |
+|--------------|--------------|--------------|
+| [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/)| 5.7.1 | Yes |
+| [AuraSkills](https://www.spigotmc.org/resources/auraskills.81069/)| 2.2.3 | No  |
+| [Essentialsx](https://essentialsx.net/downloads.html)| 2.20.1 | No   |
+| [AlonsoTags](https://www.spigotmc.org/resources/%E2%9C%85-alonsotags-1-8-%E2%80%A2-unlimited-tags-textures-custom-model-data.83664/)| 2.2.1 | No   |
+| [Gsit](https://www.spigotmc.org/resources/gsit-modern-sit-seat-and-chair-lay-and-crawl-plugin-1-16-1-21-1.62325/)| 1.10.0 | No   |
+| [LibDisguise](https://www.spigotmc.org/resources/libs-disguises-free.81/)| 10.0.44 | No   |
+
+4. Restart the server.
