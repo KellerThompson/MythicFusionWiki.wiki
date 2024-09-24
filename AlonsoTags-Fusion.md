@@ -16,7 +16,7 @@ mySkill:
     - message{m="Yep, has the new-tag"}
 ```
 
-#Mechanics
+# Mechanics
 
 ## cleanATag
 * Removes the player's tag
