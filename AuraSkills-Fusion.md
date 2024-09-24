@@ -82,12 +82,12 @@ mySkill:
 # Mechanics
 
 ## AddStat
-* Adds a stat modifier to a player. If you use it on a non player entity the condition will returns false.
+* Adds a stat modifier to a player.
 
 | Attributes    | Alias  | Description   | Default |
 |--------------|--------------|--------------|--------------|
 | modifierName| name, n | Name to identify the modifier, cannot be null. |   |
-| stat | s | The stat to check, [stats list](https://docs.aurelium.dev/auraskills-api-bukkit/dev/aurelium/auraskills/api/stat/Stats.html) | STRENGTH | 
+| stat | s | The stat for the modifier, [stats list](https://docs.aurelium.dev/auraskills-api-bukkit/dev/aurelium/auraskills/api/stat/Stats.html) | STRENGTH | 
 | value | v | Value for the modifier | 0.0 |
 | log | l | Should it be logged in the console when the modifier is applied? | false |
 
@@ -96,4 +96,47 @@ mySkill:
 mySkill:
   Skills:
     - AddStat{name=healthBuff; stat=HEALTH; value=50; log=true}
+```
+
+## RemoveStat
+* Removes a stat modifier from a player. 
+
+| Attributes    | Alias  | Description   | Default |
+|--------------|--------------|--------------|--------------|
+| modifierName| name, n | Name to identify the modifier, cannot be null. |   |
+| log | l | Should it be logged in the console when the modifier is applied? | false |
+
+* Example
+```
+mySkill:
+  Skills:
+    - RemoveStat{name=healthBuff; log=true}
+```
+
+## GiveMana
+* Gives some maná to the player. 
+
+| Attributes    | Alias  | Description   | Default |
+|--------------|--------------|--------------|--------------|
+| mana | value, m | Maná to give | 10  |
+
+* Example
+```
+mySkill:
+  Skills:
+    - GiveMana{m=50}
+```
+
+## ConsumeMana
+* Consumes some maná from the player. 
+
+| Attributes    | Alias  | Description   | Default |
+|--------------|--------------|--------------|--------------|
+| mana | value, m | Maná to consume | 10  |
+
+* Example
+```
+mySkill:
+  Skills:
+    - ConsumeMana{m=50}
 ```
