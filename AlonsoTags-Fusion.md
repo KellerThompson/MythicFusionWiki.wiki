@@ -29,7 +29,7 @@ mySkill:
   Skills:
     - cleanATag
     - message{m="You can not use that tag >:C"}
-
+```
 ## setATag
 * Set to the player the given tag.
 
