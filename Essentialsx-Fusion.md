@@ -141,9 +141,9 @@ mySkill:
 | Attributes    | Alias  | Description   | Default |
 |--------------|--------------|--------------|--------------|
 | world |  | name of the world | world |
-| x |  | Value for `x` coord | 0.0 |
-| y |  | Value for `y` coord | 100.0 |
-| z |  | Value for `z` coord | 0.0 |
+| x |  |  `x` coord | 0.0 |
+| y |  |  `y` coord | 100.0 |
+| z |  |  `z` coord | 0.0 |
 | yaw |  | Yaw value  | 0 |
 | pitch |  | Pitch value | 0 |
 
