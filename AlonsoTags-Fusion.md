@@ -16,9 +16,9 @@ mySkill:
     - message{m="Yep, has the new-tag"}
 ```
 
-# Mechanics
+# ◼ Mechanics
 
-## cleanATag
+## ◻ cleanATag
 * Removes the player's tag
 
 * Example
@@ -30,7 +30,7 @@ mySkill:
     - cleanATag
     - message{m="You can not use that tag >:C"}
 ```
-## setATag
+## ◻ setATag
 * Set to the player the given tag.
 
 | Attributes    | Alias  | Description   | Default |
