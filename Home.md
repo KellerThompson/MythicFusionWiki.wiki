@@ -6,6 +6,7 @@ MythicFusion is a Spigot plugins that integrates new conditions and mechanics fo
 2. Download the last version of MythicFusion
 3. Make sure you have the following plugins installed in your server:
 
+
 | Plugin       | Version      | Mandatory ?   |
 |--------------|--------------|--------------|
 | [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/)| 5.7.1 | Yes |
