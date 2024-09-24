@@ -3,12 +3,21 @@ These are mechanis and conditions that only need MythicMobs plugin to be loaded.
 # Conditions
 
 ## hasExpired
-* A condition that checks if the given date has expired. useful for limited time skills or events.
+* A condition that checks if the given date has expired. Useful for limited time skills or events.
 
 | Attributes    | Alias  | Description   | Default |
 |--------------|--------------|--------------|--------------|
 | date | d | The given date to check | 31-12-2000 23:00:00 |
 | format | t | Format for the date, basically you can use any format supported by [SimpleDateFormat Class](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/text/SimpleDateFormat.html) | MM-dd-yyyy HH:mm:ss |
 | zoneId| z | A time-zone ID, use any ID supported by [ZoneId Class](https://docs.oracle.com/javase/8/docs/api/java/time/ZoneId.html) or see this simple [list](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).  | America/New_York |
+
+* Example 1: Send a message to the caster if the date has expired.
+```
+mySkill:
+  Conditions:
+    - hasExpired{date=31-12-2000 23:00:00}
+  Skills:
+    - message{m="too late :c"}
+```
 
 # Mechanics
