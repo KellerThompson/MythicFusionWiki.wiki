@@ -31,3 +31,24 @@ Added mechanics and conditions for the following plugins:
 |ConsumeMana| Consumes some maná from the player.|
 |AuraSkillXP| Gives the player experience for a specific skill.|
 |AuraDamage| Similar to [damage mechanic](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/skills/mechanics/damage), the difference is that the amount is determined by the level of a specific stat.|
+
+* Essentialsx
+
+| Conditions | Description |
+|------------|--------------|
+|isAfk| Checks if the player is afk.|
+|isMuted| Checks if the player is muted. |
+|isJailed| Checks if the player is jailed.|
+|isFlying| Checks if the player is flying.|
+|isVanished| Checks if the player is vanished.|
+
+| Mechanics | Description |
+|------------|--------------|
+|EssAfk| Change the player's afk status. Similar to use the command /afk.|
+|EssFly| Change the player's flying status. Similar to use the command /fly.|
+|EssVanish| Change the player's vanish status. Similar to use the command /vanish.|
+|EssMute| Mutes a player. Similar to use the command /mute <player> <time>.|
+|EssJail| Sends a player to jail. Similar to use the command /jail <player> <jailId> <time>.|
+|SetLastLocation| When a player teleports, essentialsx saves his last position in order to be able to use the /back command. This mechanic is used to change that location.|
+
+
