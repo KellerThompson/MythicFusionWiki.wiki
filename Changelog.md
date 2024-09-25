@@ -51,4 +51,26 @@ Added mechanics and conditions for the following plugins:
 |EssJail| Sends a player to jail. Similar to use the command /jail <player> <jailId> <time>.|
 |SetLastLocation| When a player teleports, essentialsx saves his last position in order to be able to use the /back command. This mechanic is used to change that location.|
 
+* Gsit 
 
+| Conditions | Description |
+|------------|--------------|
+|isSitting| Cheks if a player is sitting.|
+
+* LibDisguise 
+
+| Conditions | Description |
+|------------|--------------|
+|disguised| Cheks if a target is disguised.|
+
+* Vanilla
+
+| Conditions | Description |
+|------------|--------------|
+|hasExpired| A condition that checks if the given date has expired. |
+|timePlayed| A simple condition that checks for the hours a player has played. |
+|sameWorld|  Checks if the caster and the target are in the same world. |
+
+| Mechanics| Description |
+|------------|--------------|
+|DiscordWeebHook| Send a message to a discord using weebhooks. |
