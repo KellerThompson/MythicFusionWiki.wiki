@@ -3,7 +3,7 @@ These mechanics and conditions require [VotingPlugin](https://www.spigotmc.org/r
 # ◼ Conditions
 
 ## ◻ hasVotes
-* Checks if the player has the given tag. If you use it on a non player entity the condition will returns false.
+* Checks if the player has enough vote points. If you use it on a non player entity the condition will returns false.
 
 | Attributes    | Alias  | Description   | Default |
 |--------------|--------------|--------------|--------------|
