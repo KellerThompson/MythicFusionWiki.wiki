@@ -19,6 +19,22 @@ mySkill:
     - message{m="touch grass"}
 ```
 
+## ◻ AuraSkillAverage
+* Checks if the target player has the required average skill level or higher. If you use it on a non player entity the condition will returns false.
+
+| Attributes    | Alias  | Description   | Default |
+|--------------|--------------|--------------|--------------|
+| level    | value, l, average, av | Required average skill level | 1.0|
+
+* Example: Sends a message to the caster if has at least 100 levels on mining.
+```
+mySkill:
+  Conditions:
+    - AuraSkillAverage{level=500;} true
+  Skills:
+    - message{m="touch grass"}
+```
+
 ## ◻ AuraStat
 * Checks if the target player has the required stat level or higher. If you use it on a non player entity the condition will returns false.
 
@@ -176,4 +192,30 @@ mySkill:
 mySkill:
   Skills:
     - AuraDamage{stat=HEALTH; p=0.5} @EIR{r=5}
+```
+
+# ◼ Events
+
+Execute skills on specific events. For this to work you need to **create a skill in your MythicMobs configuration**. The caster of the skill will be the player related to the event.
+
+| Event    | Skill name|
+|--------------|--------------|
+|SkillLevelUpEvent|onSkillLevelUp|
+|ManaAbilityActivateEvent|onManaAbilityActivate|
+|ManaAbilityRefreshEvent|onManaAbilityRefresh|
+
+* Example: When a player levels up a skill a stat boost is given for 5 min.
+```
+
+onSkillLevelUp:
+  Skills:
+    - Aura{auraName=healthBuffAura; duration=6000; onStartSkill=startBuff; onEndSkill=endBuff;} @self
+
+startBuff:
+  Skills:
+      - AddStat{name=healthBuff; stat=HEALTH; value=50;}
+
+endBuff:
+  Skills:
+      - RemoveStat{name=healthBuff;}
 ```
