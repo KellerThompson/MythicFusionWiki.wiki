@@ -65,3 +65,31 @@ mySkill:
   Skills:
     - DiscordWeebHook{url=https://discord.com/api/webhooks/000yourUrl0000; file=myFile}
 ```
+
+# ◼ Events
+
+Execute skills on specific events. For this to work you need to **create a skill in your MythicMobs configuration**. The caster of the skill will be the player related to the event.
+
+| Event    | Skill name|
+|--------------|--------------|
+|PlayerRespawnEvent|onPlayerRespawn|
+|RaidTriggerEvent|onRaidTrigger|
+|PlayerChangedWorldEvent|onPlayerChangedWorld|
+|PlayerJoinEvent|onPlayerJoin|
+
+* Example: When a player starts a raid, a stat boost is given for 5 min and a message is sent to all other players.
+```
+#addStat and removeStat mechanic needs AuraSkill plugin to work
+onRaidTrigger:
+  Skills:
+    - message{m="<caster.name> has triggerd a raid"} @server
+    - Aura{auraName=healthBuffAura; duration=6000; onStartSkill=startBuff; onEndSkill=endBuff;} @self
+
+startBuff:
+  Skills:
+      - AddStat{name=healthBuff; stat=HEALTH; value=50;}
+
+endBuff:
+  Skills:
+      - RemoveStat{name=healthBuff;}
+```
