@@ -17,6 +17,7 @@ MythicFusion is a Spigot plugin that integrates new conditions and mechanics for
 | [AlonsoTags](https://www.spigotmc.org/resources/%E2%9C%85-alonsotags-1-8-%E2%80%A2-unlimited-tags-textures-custom-model-data.83664/)| 2.2.1 | No |  [See here](https://github.com/KellerThompson/MythicFusionWiki/wiki/AlonsoTags-Fusion)|
 | [Gsit](https://www.spigotmc.org/resources/gsit-modern-sit-seat-and-chair-lay-and-crawl-plugin-1-16-1-21-1.62325/)| 1.10.0 | No   | [See here](https://github.com/KellerThompson/MythicFusionWiki/wiki/Gsit-Fusion)|
 | [LibDisguise](https://www.spigotmc.org/resources/libs-disguises-free.81/)| 10.0.44 | No   | [See here](https://github.com/KellerThompson/MythicFusionWiki/wiki/LibDisguise-Fusion)|
+|[VotingPlugin](https://www.spigotmc.org/resources/votingplugin.15358/)|6.17.1|No|[See here](https://github.com/KellerThompson/MythicFusionWiki/wiki/VotingPlugin-Fusion)|
 
 4. Restart the server.
 5. Enjoy the new mechanics and conditions.
