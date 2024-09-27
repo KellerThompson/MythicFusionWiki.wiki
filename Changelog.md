@@ -1,3 +1,34 @@
+# 0.2 - BETA
+
+New feature, execute skills on specific events. For this to work you need to create a skill in your MythicMobs configuration. The caster of the skill will be the player related to the event.
+
+| Plugin    | Event    | Skill name|
+|------------|--------------|--------------|
+|[AuraSkills](https://github.com/KellerThompson/MythicFusionWiki/wiki/AuraSkills-Fusion#-events)|SkillLevelUpEvent|onSkillLevelUp|
+|[AuraSkills](https://github.com/KellerThompson/MythicFusionWiki/wiki/AuraSkills-Fusion#-events)|ManaAbilityActivateEvent|onManaAbilityActivate|
+|[AuraSkills](https://github.com/KellerThompson/MythicFusionWiki/wiki/AuraSkills-Fusion#-events)|ManaAbilityRefreshEvent|onManaAbilityRefresh|
+|[Essentialx](https://github.com/KellerThompson/MythicFusionWiki/wiki/Essentialsx-Fusion#-events)|JailStatusChangeEvent|onJail|
+|[Essentialx](https://github.com/KellerThompson/MythicFusionWiki/wiki/Essentialsx-Fusion#-events)|MuteStatusChangeEvent|onMute|
+|[Vanilla](https://github.com/KellerThompson/MythicFusionWiki/wiki/Vanilla-Fusion#-events)|PlayerRespawnEvent|onPlayerRespawn|
+|[Vanilla](https://github.com/KellerThompson/MythicFusionWiki/wiki/Vanilla-Fusion#-events)|RaidTriggerEvent|onRaidTrigger|
+|[Vanilla](https://github.com/KellerThompson/MythicFusionWiki/wiki/Vanilla-Fusion#-events)|PlayerChangedWorldEvent|onPlayerChangedWorld|
+|[Vanilla](https://github.com/KellerThompson/MythicFusionWiki/wiki/Vanilla-Fusion#-events)|PlayerJoinEvent|onPlayerJoin|
+
+Added new mechanics and conditions for the following plugins:
+
+* New Conditions
+
+| Plugin     | Condition   | Description  |
+|------------|-------------|--------------|
+|AuraSkills  | AuraSkillAverage| Checks if the target player has the required average skill level or higher. |
+|VotingPlugin | hasVotes| Checks if the player has enough vote points. |
+
+* New Mechanics
+
+| Plugin     | Mechanic  | Description  |
+|------------|-----------|--------------|
+|VotingPlugin | removeVotes| Removes vote points from a player. |
+
 # 0.1 - BETA
 
 Added new mechanics and conditions for the following plugins:
