@@ -155,3 +155,30 @@ mySkill:
   Skills:
     - SetLastLocation{world=hub; y=80;}
 ```
+
+# ◼ Events
+
+Execute skills on specific events. For this to work you need to **create a skill in your MythicMobs configuration**. The caster of the skill will be the player related to the event.
+
+| Event    | Skill name|
+|--------------|--------------|
+|JailStatusChangeEvent|onJail|
+|MuteStatusChangeEvent|onMute|
+
+* Example: When a player is sent to jail, a stat debuff is given for 5 min and a message is sent to all other players.
+```
+#addStat and removeStat mechanic needs AuraSkill plugin to work
+onJail:
+  Skills:
+    - message{m="<caster.name> has been sent to jail"} @server
+    - Aura{auraName=healthDebuffAura; duration=6000; onStartSkill=startDebuff; onEndSkill=endDebuff;} @self
+
+#AddStat mechanic can be used with negative values to create a debuff effect
+startDebuff:
+  Skills:
+      - AddStat{name=healthdebuff; stat=HEALTH; value=-20;}
+
+endDebuff:
+  Skills:
+      - RemoveStat{name=healthdeuff;}
+```
