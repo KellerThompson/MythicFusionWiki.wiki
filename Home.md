@@ -33,7 +33,7 @@ MythicFusion enables the `execution of skills` with the player as the caster on 
 |--------------|--------------|--------------|-------------|
 | mythicfusion| mfusion, mf | Base command for the plugin|mythicfusion.basecommand
 
-## Subcommands
+## ◻ Subcommands
 | SubCommand   | parent command |Description | Permission |
 |--------------|--------------|--------------|--------------|
 | reload | mythicfusion |Reload the plugin, list of trinkets | mythicfusion.reload|
