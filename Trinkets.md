@@ -7,7 +7,7 @@ By default the trinket system checks on player inventory every 200 ticks (10 sec
 
 ## ◻ Example
 The way to configure a trinket is easy. 
-* Create the item you want on your MythicMobs config and the skill that it will activate.
+* First create the item you want on your MythicMobs config and the skill that it will activate.
 ```
 #Item example
 
