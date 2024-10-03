@@ -38,7 +38,7 @@ regenBuff:
 * Now you just have to add in the **MythicFusion config file**, on the List section, the pair `MythicType: SkillName`, just like this.
 ```
   List:
-    shinyDiamond: regenBuff
+    shinyDiamond: "regenBuff"
 ```
 
 Use the command `/mf reload` to reload the list of trinket. With this, if the player has a shiny diamond in his inventory and if he has at least 5 mana points, he will get regeneration effect.
