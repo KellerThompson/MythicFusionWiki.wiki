@@ -3,7 +3,10 @@ _In World of Warcraft, trinkets are special items that players equip to gain uni
 
 The `Trinket System` allows players to trigger specific skills by having designated MythicMobs items in their inventory. Each trinket is linked to a predefined skill that activates automatically if the item is present.
 
-By default the trinket system checks on player inventory every 200 ticks (10 sec), this can be changed in the config.yml file. You can enable the searching on shulkers in player's inventory. All executed skills by trinkets takes the **player as the caster**.
+* By default the trinket system checks on player inventory every 200 ticks (10 sec), this can be changed in the config.yml file. 
+* You also can enable the searching on shulkers in player's inventory. 
+* The trinket system can be disable on the config file. 
+* All executed skills by trinkets takes the **player as the caster**.
 
 ## ◻ Example
 The way to configure a trinket is easy. 
