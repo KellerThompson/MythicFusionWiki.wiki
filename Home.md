@@ -36,7 +36,7 @@ MythicFusion enables the `execution of skills` with the player as the caster on 
 ## ◻ Subcommands
 | SubCommand   | parent command |Description | Permission |
 |--------------|--------------|--------------|--------------|
-| reload | mythicfusion |Reload the plugin, list of [`trinkets`](https://github.com/KellerThompson/MythicFusionWiki/wiki/Trinkets)| mythicfusion.reload|
+| reload | mythicfusion |Reload the list of [`trinkets`](https://github.com/KellerThompson/MythicFusionWiki/wiki/Trinkets)| mythicfusion.reload|
 
 # ◼ License
 * All rights reserved.
