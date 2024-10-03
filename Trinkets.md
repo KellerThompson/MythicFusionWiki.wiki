@@ -34,7 +34,7 @@ regenBuff:
     - potion{type=REGENERATION; duration=240; level=0} @self
 ```
 
-* Now you just have to add in the **MythicFusion config file**, on the List section, the pair "MythicType: SkillName", just like this.
+* Now you just have to add in the **MythicFusion config file**, on the List section, the pair `MythicType: SkillName`, just like this.
 ```
   List:
     shinyDiamond: regenBuff
