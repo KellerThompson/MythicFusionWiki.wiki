@@ -1,4 +1,4 @@
-## ◻ Description
+# ◻ Description
 MythicFusion is a powerful Spigot plugin designed to extend the functionality of MythicMobs by introducing custom `conditions` and `mechanics`. It allows integration with other plugins.
 
 Also the new [`Trinket System`](https://github.com/KellerThompson/MythicFusionWiki/wiki/Trinkets) that allows players to trigger specific skills by having designated MythicMobs items in their inventory. Each trinket is linked to a predefined skill that activates automatically when the item is present. This mechanic can be configured to work with various plugins like  Aurelium Skills, enabling seamless integration of custom effects, buffs, or conditions tied to specific items, offering a flexible and dynamic gameplay experience.
@@ -8,7 +8,7 @@ MythicFusion enables the `execution of skills` with the player as the caster on 
 * This is my first plugin so if you find an error/bug please create an issue [here](https://github.com/KellerThompson/MythicFusionWiki/issues). 
 * All comments and suggestions are wellcome
 
-## ◻ Installation 
+# ◻ Installation 
 1. Use `spigot/paper 1.20 - 1.21` and `java 21`
 2. Download the last version of MythicFusion [here](https://modrinth.com/plugin/mythicfusion).
 3. Make sure you have the following plugins installed in your server:
@@ -28,16 +28,16 @@ MythicFusion enables the `execution of skills` with the player as the caster on 
 5. Enjoy the new mechanics and conditions.
 6. If you find an error/bug report the issue [here](https://github.com/KellerThompson/MythicFusionWiki/issues)
 
-## ◻ Commands
+# ◻ Commands
 | Command       | Aliases      | Description | Permission|
 |--------------|--------------|--------------|-------------|
 | mythicfusion| mfusion, mf | Base command for the plugin|mythicfusion.basecommand
 
-### Subcommands
+## Subcommands
 | SubCommand   | parent command |Description | Permission |
 |--------------|--------------|--------------|--------------|
 | reload | mythicfusion |Reload the plugin, list of trinkets | mythicfusion.reload|
 
-## ◻ License
+# ◻ License
 * All rights reserved.
 
