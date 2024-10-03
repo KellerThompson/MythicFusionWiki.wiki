@@ -4,6 +4,7 @@ That was my inspiration for create this trinket system. The `Trinket System` all
 
 By defualt the trinket system checks on player inventory every 200 ticks (10 sec), this can be changed in the config.yml file. You can enable the searching on shulkers in player's inventory.
 
+## Example
 The way to configure a trinket is easy. 
 * Create the item you want on your MythicMobs config and the skill that it will activate.
 ```
