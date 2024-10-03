@@ -38,6 +38,7 @@ regenBuff:
 * Now you just have to add in the **MythicFusion config file**, on the List section, the pair `MythicType: "SkillName"`, just like this.
 ```
   List:
+    myMythicMobItem: "skillToActivate"
     shinyDiamond: "regenBuff"
 ```
 
