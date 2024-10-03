@@ -1,3 +1,8 @@
+# 0.3 - BETA
+New feature, the [Trinket System](https://github.com/KellerThompson/MythicFusionWiki/wiki/Trinkets) allows players to trigger specific skills by having designated MythicMobs items in their inventory. Each trinket is linked to a predefined skill that activates automatically when the item is present.
+
+Added main command and reload subcommand.
+
 # 0.2 - BETA
 
 New feature, execute skills on specific events. For this to work you need to create a skill in your MythicMobs configuration. The caster of the skill will be the player related to the event.
