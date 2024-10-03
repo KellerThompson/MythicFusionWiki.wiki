@@ -1,5 +1,5 @@
 # ◼ Description
-_In World of Warcraft, trinkets are special items that players equip to gain unique bonuses or activate powerful abilities. These can provide passive stat boosts or grant effects, such as healing, damage increases, or utility abilities, enhancing combat and gameplay strategy._
+_In World of Warcraft, trinkets are special items that players equip to gain unique bonuses or powerful abilities. These can provide passive stat boosts or grant effects, such as healing, damage increases, or utility abilities, enhancing combat and gameplay strategy._
 
 That was my inspiration for create this trinket system. The `Trinket System` allows players to trigger specific skills by having designated MythicMobs items in their inventory. Each trinket is linked to a predefined skill that activates automatically when the item is present.
 
