@@ -29,14 +29,14 @@ MythicFusion enables the `execution of skills` with the player as the caster on 
 6. If you find an error/bug report the issue [here](https://github.com/KellerThompson/MythicFusionWiki/issues)
 
 # ◼ Commands
-| Command       | Aliases      | Description | Permission|
+| Command| Aliases| Description|Permission|
 |--------------|--------------|--------------|-------------|
-| mythicfusion| mfusion, mf | Base command for the plugin|mythicfusion.basecommand
+| mythicfusion| mfusion, mf | Base command for the plugin| ```mythicfusion.basecommand```|
 
 ## ◻ Subcommands
 | SubCommand   | parent command |Description | Permission |
 |--------------|--------------|--------------|--------------|
-| reload | mythicfusion |Reload the list of [`trinkets`](https://github.com/KellerThompson/MythicFusionWiki/wiki/Trinkets)| mythicfusion.reload|
+| reload | mythicfusion |Reload the list of [`trinkets`](https://github.com/KellerThompson/MythicFusionWiki/wiki/Trinkets)| ```mythicfusion.reload```|
 
 # ◼ License
 * All rights reserved.
