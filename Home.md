@@ -1,9 +1,9 @@
 # ◼ Description
-MythicFusion is a powerful Spigot plugin designed to extend the functionality of MythicMobs by introducing custom `conditions` and `mechanics`. It allows integration with other plugins.
+MythicFusion is a spigot plugin designed to extend the functionality of MythicMobs by introducing custom `conditions` and `mechanics` that allows integration with other plugins.
 
-Also the new [`Trinket System`](https://github.com/KellerThompson/MythicFusionWiki/wiki/Trinkets) that allows players to trigger specific skills by having designated MythicMobs items in their inventory. Each trinket is linked to a predefined skill that activates automatically when the item is present. This mechanic can be configured to work with various plugins like  Aurelium Skills, enabling seamless integration of custom effects, buffs, or conditions tied to specific items, offering a flexible and dynamic gameplay experience.
+MythicFusion enables the `execution of skills` with the player as the caster on `specific events`, this works for plugin and vanilla events. 
 
-MythicFusion enables the `execution of skills` with the player as the caster on `specific events`, this works for plugin and vanilla events. This plugin is ideal for enhancing combat systems, skill-based events, and dynamic interactions within the server, providing flexibility and depth for advanced mob and player mechanics.
+Also the new [Trinket System](https://github.com/KellerThompson/MythicFusionWiki/wiki/Trinkets)  allows players to trigger specific skills by having designated MythicMobs items in their inventory. Each item is linked to a predefined skill that activates automatically when the item is present. This mechanic can be configured to work with various plugins like  Aurelium Skills, enabling the integration of custom effects, buffs, or conditions, offering a flexible and dynamic gameplay experience.
 
 * This is my first plugin so if you find an error/bug please create an issue [here](https://github.com/KellerThompson/MythicFusionWiki/issues). 
 * All comments and suggestions are wellcome
@@ -40,4 +40,3 @@ MythicFusion enables the `execution of skills` with the player as the caster on 
 
 # ◼ License
 * All rights reserved.
-
