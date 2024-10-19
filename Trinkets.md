@@ -16,7 +16,7 @@ The way to configure a trinket is easy.
 
 shinyDiamond:
   Id: DIAMOND
-  Display: '<gradient:#00ff00:#00ffff>Diamante Brillante</gradient>'
+  Display: '<gradient:#00ff00:#00ffff>Shiny Diamond</gradient>'
   Lore:
     - ''
     - '&7A diamond that consumes &b5 mana points'
