@@ -3,7 +3,7 @@ New skill/items examples are loading as a pack on MythicMobs/packs folder.
 * These examples must be overwritten at each restart for future updates.
 * If you want to create new items/skills I recommend you to do it in a new file in your mythicmobs configuration.
 
-Change in the trinket system, now it is not necessary to include the item-skill pair. 
+Change in the [Trinket System](https://github.com/KellerThompson/MythicFusionWiki/wiki/Trinkets), now it is not necessary to include the item-skill pair. 
 * The only requirement is that the skill has the same name as the item.
 
 # 0.3 - BETA
