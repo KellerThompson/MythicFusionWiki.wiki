@@ -12,7 +12,6 @@ The `Trinket System` allows players to trigger specific skills by having designa
 The way to configure a trinket is easy. 
 * First create the item you want on your MythicMobs config and the skill that it will activate.
 * Make sure the skill has the same name that the item.
-* This example of a trinket is automatically included in the FusionPack folder in Mythicmobs/packs
 ```
 #Item example
 
@@ -41,3 +40,4 @@ shinyDiamond:
 ```
 
 * Do not forget to reload mythicmobs config using `/mm reload`. With this, if the player has a shiny diamond in his inventory and if he has at least 5 mana points, he will get regeneration effect.
+* This example of a trinket is automatically included in the FusionPack folder in Mythicmobs/packs
