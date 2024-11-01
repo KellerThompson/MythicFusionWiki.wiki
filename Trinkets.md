@@ -11,6 +11,7 @@ The `Trinket System` allows players to trigger specific skills by having designa
 ## ◻ Example
 The way to configure a trinket is easy. 
 * First create the item you want on your MythicMobs config and the skill that it will activate.
+* Make sure the skill has the same name that the item.
 ```
 #Item example
 
@@ -30,7 +31,7 @@ shinyDiamond:
 ```
 #Skill example
 
-regenBuff:
+shinyDiamond:
   Conditions:
     - AuraMana{value=5} true
   Skills:
@@ -38,11 +39,4 @@ regenBuff:
     - potion{type=REGENERATION; duration=240; level=0} @self
 ```
 
-* Now you just have to add in the **MythicFusion config file**, on the List section, the pair `MythicType: "SkillName"`, just like this.
-```
-  List:
-    myMythicMobItem: "skillToActivate"
-    shinyDiamond: "regenBuff"
-```
-
-Use the command `/mf reload` to reload the list of trinket. With this, if the player has a shiny diamond in his inventory and if he has at least 5 mana points, he will get regeneration effect.
+* Do not forget to reload mythicmobs config using `/mm reload`. With this, if the player has a shiny diamond in his inventory and if he has at least 5 mana points, he will get regeneration effect.
