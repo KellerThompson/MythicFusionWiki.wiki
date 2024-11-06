@@ -5,6 +5,8 @@ MythicFusion enables the `execution of skills` with the player as the caster on 
 
 Also the new [Trinket System](https://github.com/KellerThompson/MythicFusionWiki/wiki/Trinkets)  allows players to trigger specific skills by having designated MythicMobs items in their inventory. Each item is linked to a predefined skill that activates automatically when the item is present. This mechanic can be configured to work with various plugins like  Aurelium Skills, enabling the integration of custom effects, buffs, or conditions, offering a flexible and dynamic gameplay experience.
 
+Utility commands, such as the **skill subcommand** that allows players to use specific skills with the necessary permission.
+
 * This is my first plugin so if you find an error/bug please create an issue [here](https://github.com/KellerThompson/MythicFusionWiki/issues). 
 * All comments and suggestions are wellcome
 
