@@ -1,5 +1,17 @@
+# 0.5 - Beta
+### Skill Command
+* Now players can execute a skill using a command. The player needs to have permission for the subcommand (`mythicfusion.skill`) and for the specific skill (`mythicfusion.skill.<skillName>`). 
+* Also you can use `mythicfusion.skill.*` to give permission for every skill.
+* Don't forget to give permission for the base command (`mythicfusion.basecommand`).
+
+### FusionPack
+* Added new trinket example to the FusionPack, this pack is loaded at each server restart in the MythicMobs/packs folder. 
+
+### Fix
+* Deleted some duplicated files.
+
 # 0.4 - BETA
-New skill/items examples are loading as a pack on MythicMobs/packs folder. 
+New skill/items examples are loading as a pack in the MythicMobs/packs folder. 
 * These examples must be overwritten at each restart for future updates.
 * If you want to create new items/skills I recommend you to do it in a new file in your mythicmobs configuration.
 
