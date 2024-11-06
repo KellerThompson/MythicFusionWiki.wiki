@@ -37,7 +37,7 @@ Also the new [Trinket System](https://github.com/KellerThompson/MythicFusionWiki
 | SubCommand   |Description | Permission |
 |--------------|--------------|--------------|
 | reload | Reload the plugin| ```mythicfusion.reload```|
-| skill | Execute a skill with the player as the caster. The player needs to have permission for the subcommand and for the specific skill. | ```mythicfusion.skill```, ```mythicfusion.skill.<skillName>```|
+| skill | Execute a skill with the player as the caster. The player needs to have permission for the subcommand and for the specific skill. | For subcomand: ```mythicfusion.skill```, for each skill: ```mythicfusion.skill.<skillName>```|
 
 # ◼ License
 * All rights reserved.
