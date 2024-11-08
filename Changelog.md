@@ -1,4 +1,4 @@
-# 0.5 - Beta
+# 0.5 - BETA
 **Skill Command**
 * Now players can execute a skill using a command. The player needs to have permission for the subcommand (`mythicfusion.skill`) and for the specific skill (`mythicfusion.skill.<skillName>`). 
 * Also you can use `mythicfusion.skill.*` to give permission for every skill.
