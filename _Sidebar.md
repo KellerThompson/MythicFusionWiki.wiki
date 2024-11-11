@@ -12,15 +12,18 @@
 
 * [License](https://github.com/KellerThompson/MythicFusionWiki/wiki#-license)
 
-<details open>
-  <summary>New Mechanics and Conditions</summary>
+### New Mechanics and Conditions
 
-  - [Vanilla](https://github.com/KellerThompson/MythicFusionWiki/wiki/Vanilla-Fusion)
-  - [AuraSkills](https://github.com/KellerThompson/MythicFusionWiki/wiki/AuraSkills-Fusion)
-  - [Essentialsx](https://github.com/KellerThompson/MythicFusionWiki/wiki/Essentialsx-Fusion)
-  - [AlonsoTags](https://github.com/KellerThompson/MythicFusionWiki/wiki/AlonsoTags-Fusion)
-  - [Gsit](https://github.com/KellerThompson/MythicFusionWiki/wiki/Gsit-Fusion)
-  - [LibDisguise](https://github.com/KellerThompson/MythicFusionWiki/wiki/LibDisguise-Fusion)
-  - [VotingPlugin](https://github.com/KellerThompson/MythicFusionWiki/wiki/VotingPlugin-Fusion)
+* [Vanilla](https://github.com/KellerThompson/MythicFusionWiki/wiki/Vanilla-Fusion)
 
-</details>
+* [AuraSkills](https://github.com/KellerThompson/MythicFusionWiki/wiki/AuraSkills-Fusion)
+
+* [Essentialsx](https://github.com/KellerThompson/MythicFusionWiki/wiki/Essentialsx-Fusion)
+
+* [AlonsoTags](https://github.com/KellerThompson/MythicFusionWiki/wiki/AlonsoTags-Fusion)
+
+* [Gsit](https://github.com/KellerThompson/MythicFusionWiki/wiki/Gsit-Fusion)
+
+* [LibDisguise](https://github.com/KellerThompson/MythicFusionWiki/wiki/LibDisguise-Fusion)
+
+* [VotingPlugin](https://github.com/KellerThompson/MythicFusionWiki/wiki/VotingPlugin-Fusion)
