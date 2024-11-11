@@ -14,11 +14,11 @@
 
 * [Vanilla](https://github.com/KellerThompson/MythicFusionWiki/wiki/Vanilla-Fusion)
 
+* [AlonsoTags](https://github.com/KellerThompson/MythicFusionWiki/wiki/AlonsoTags-Fusion)
+
 * [AuraSkills](https://github.com/KellerThompson/MythicFusionWiki/wiki/AuraSkills-Fusion)
 
 * [Essentialsx](https://github.com/KellerThompson/MythicFusionWiki/wiki/Essentialsx-Fusion)
-
-* [AlonsoTags](https://github.com/KellerThompson/MythicFusionWiki/wiki/AlonsoTags-Fusion)
 
 * [Gsit](https://github.com/KellerThompson/MythicFusionWiki/wiki/Gsit-Fusion)
 
