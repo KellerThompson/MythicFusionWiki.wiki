@@ -1,4 +1,4 @@
-### MythicFusion Wiki
+## MythicFusion Wiki
 
 * [Description](https://github.com/KellerThompson/MythicFusionWiki/wiki#-description)
 
@@ -12,7 +12,7 @@
 
 * [License](https://github.com/KellerThompson/MythicFusionWiki/wiki#-license)
 
-### New Mechanics and Conditions
+## New Mechanics and Conditions
 
 * [Vanilla](https://github.com/KellerThompson/MythicFusionWiki/wiki/Vanilla-Fusion)
 
