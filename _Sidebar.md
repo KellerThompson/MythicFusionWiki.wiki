@@ -6,8 +6,6 @@
 
 * [Commands](https://github.com/KellerThompson/MythicFusionWiki/wiki#-commands-1)
 
-* [Trinkets](https://github.com/KellerThompson/MythicFusionWiki/wiki/Trinkets)
-
 * [Changelog](https://github.com/KellerThompson/MythicFusionWiki/wiki/Changelog)
 
 * [License](https://github.com/KellerThompson/MythicFusionWiki/wiki#-license)
@@ -27,3 +25,9 @@
 * [LibDisguise](https://github.com/KellerThompson/MythicFusionWiki/wiki/LibDisguise-Fusion)
 
 * [VotingPlugin](https://github.com/KellerThompson/MythicFusionWiki/wiki/VotingPlugin-Fusion)
+
+## Trinkets
+
+* [Description](https://github.com/KellerThompson/MythicFusionWiki/wiki/Trinkets)
+
+* [Example](https://github.com/KellerThompson/MythicFusionWiki/wiki/Trinkets#-example)
