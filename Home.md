@@ -44,7 +44,7 @@ Utility commands, such as the `skill command` that allows players to use specifi
 | SubCommand   |Description | Permission |Example|
 |--------------|--------------|--------------|-------------|
 | reload | Reload the plugin| ```mythicfusion.reload```| `/mf reload`|
-| skill | Execute a skill with the player as the caster. The player needs to have permission for the subcommand and for the specific skill. | For subcomand: ```mythicfusion.skill```, for each skill: ```mythicfusion.skill.<skillName>```| `/mf skill [skillName]`|
+| skill | Allows players to execute a skill. The player needs to have permission for the subcommand and for the specific skill. | For subcomand: ```mythicfusion.skill```, for each skill: ```mythicfusion.skill.<skillName>```| `/mf skill [skillName]`|
 
 # ◼ License
 * All rights reserved.
