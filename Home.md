@@ -45,6 +45,6 @@ Utility commands, such as the `skill command` that allows players to use specifi
 |--------------|--------------|--------------|-------------|
 | reload | Reload the plugin| ```mythicfusion.reload```| `/mf reload`|
 | skill | Allows players to execute a skill. The player needs to have permission for the subcommand and for the specific skill. | For subcomand: ```mythicfusion.skill```, for each skill: ```mythicfusion.skill.<skillName>```| `/mf skill [skillName]`|
-
+| sudoSkill | Allows forcing a player to cast a skill, can be use on console or by a player with the permission. Command alias `ss` | `mythicfusion.sudoskill` | `/mf sudoSkill [casterName] [skillName]`|
 # ◼ License
 * All rights reserved.
