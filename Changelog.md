@@ -1,3 +1,11 @@
+# 0.5.1 - BETA
+**SudoSkill Command**
+* New command that allows forcing a player to cast a skill.
+* Can be use on console or by a player with the permission.
+
+**Skill Command**
+* Added validations for the command
+
 # 0.5 - BETA
 **Skill Command**
 * Now players can execute a skill using a command. The player needs to have permission for the subcommand (`mythicfusion.skill`) and for the specific skill (`mythicfusion.skill.<skillName>`). 
