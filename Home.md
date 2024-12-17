@@ -3,13 +3,13 @@ MythicFusion is a spigot plugin designed to extend the functionality of MythicMo
 
 MythicFusion enables the `execution of skills` with the player as the caster on `specific events` or by command, this works for plugin and vanilla events. .
 
-### ◻ New MythicMobs mechanics and conditions
+### ⏵ New MythicMobs mechanics and conditions
 At the moment, MythicFusion integrates `16 new conditions` and `15 mechanics` from 6 different plugins such as **AuraSkills**, **AlonsoTags**, **Essentialsx**, **Gsit**, **LibDisguise** and **VotingPlugin**. Over time I plan to continue integrating more.
 
-### ◻ Trinkets
+### ⏵ Trinkets
 Also the new [`Trinket System`](https://github.com/KellerThompson/MythicFusionWiki/wiki/Trinkets) that allows players to trigger specific skills by having designated MythicMobs items in their inventory. Each trinket is linked to a predefined skill that activates automatically when the item is present.
 
-### ◻ Commands
+### ⏵ Commands
 Utility commands, such as the `skill command` and `sudoSkill command` that allows players to use specific skills with the necessary permission.
 
 * This is my first plugin so if you find an error/bug please create an issue [here](https://github.com/KellerThompson/MythicFusionWiki/issues). 
@@ -40,11 +40,12 @@ Utility commands, such as the `skill command` and `sudoSkill command` that allow
 |--------------|--------------|--------------|-------------|-------------|
 | mythicfusion| mfusion, mf | Base command for the plugin| ```mythicfusion.basecommand```| `/mf [subCommand] [args]`|
 
-## ◻ Subcommands
-| SubCommand   | Alias |Description | Permission |Example|
-|--------------|------------|--------------|--------------|-------------|
-| reload | | Reload the plugin| ```mythicfusion.reload```| `/mf reload`|
-| skill | | Allows players to execute a skill. The player needs to have permission for the subcommand and for the specific skill. | For subcomand: ```mythicfusion.skill```, for each skill: ```mythicfusion.skill.<skillName>```| `/mf skill [skillName]`|
-| sudoSkill |  ss | Allows forcing a player to cast a skill, can be use on console or by a player with the permission.| `mythicfusion.sudoskill` | `/mf sudoSkill [casterName] [skillName]`|
+### ⏵ Subcommands
+| SubCommand   |Description | Permission |Example|
+|--------------|--------------|--------------|-------------|
+| reload | Reload the plugin| ```mythicfusion.reload```| `/mf reload`|
+| skill | Execute a skill with the player as the caster. The player needs to have permission for the subcommand and for the specific skill. | For subcomand: ```mythicfusion.skill```, for each skill: ```mythicfusion.skill.<skillName>```| `/mf skill [skillName]`|
+| sudoSkill | Allows forcing a player to cast a skill, can be use on console or by a player with the permission. Command alias `ss` | `mythicfusion.sudoskill` | `/mf sudoSkill [casterName] [skillName]`|
+
 # 🔹 License
 * All rights reserved.
