@@ -1,3 +1,10 @@
+# 0.5.3 - BETA
+**Commands**
+* Internal change, rewritten command code for better handling.
+
+**Custom Mechanics**
+* Added additional check for custom mechanics when the respective plugin is not active.
+
 # 0.5.1 - BETA
 **SudoSkill Command**
 * New command that allows forcing a player to cast a skill.
