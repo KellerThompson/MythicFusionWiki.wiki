@@ -31,3 +31,9 @@
 * [Description](https://github.com/KellerThompson/MythicFusionWiki/wiki/Trinkets)
 
 * [Example](https://github.com/KellerThompson/MythicFusionWiki/wiki/Trinkets#-example)
+
+## FusionItems
+
+* [Description](https://github.com/KellerThompson/MythicFusionWiki/wiki/Fusion-Items#-description)
+
+* [Example](https://github.com/KellerThompson/MythicFusionWiki/wiki/Fusion-Items#-example)
