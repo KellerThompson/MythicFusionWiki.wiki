@@ -1,6 +1,6 @@
 # 0.6 - BETA
 **Fusion Items**
-* Now players can execute skills using left- or right-click with MythicMobs items. I know there are better options for this, but if you're on low-budget this can be a solution. [Config Example](https://github.com/KellerThompson/MythicFusionWiki/wiki/Fusion-Items)
+* Now players can execute skills using `left- or right-click` with MythicMobs items. I know there are better options for this, but if you're on low-budget this can be a solution. [Config Example](https://github.com/KellerThompson/MythicFusionWiki/wiki/Fusion-Items)
 
 **⚠ Updated Dependencies**
 * Mythicmobs: `5.8.2`
