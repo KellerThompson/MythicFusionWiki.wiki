@@ -1,3 +1,15 @@
+# 0.6 - BETA
+**Fusion Items**
+* Now players can execute skills using left- or right-click with MythicMobs items. I know there are better options for this, but if you're on low-budget this can be a solution. [Config Example](https://github.com/KellerThompson/MythicFusionWiki/wiki/Fusion-Items)
+
+**⚠ Updated Dependencies**
+* Mythicmobs: `5.8.2`
+* AuraSkills: `2.2.8`
+* Essentialsx: `2.21.0`
+* Gsit: `2.3.1`
+* LibDisguise: `11.0.5`
+* VotingPlugin: `6.18.4`
+
 # 0.5.3 - BETA
 **Commands**
 * Internal change, rewritten command code for better handling.
